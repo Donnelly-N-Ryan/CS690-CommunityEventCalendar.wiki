@@ -1,5 +1,12 @@
 Welcome to the CS690-CommunityEventCalendar wiki!
 
+# Table of Contents
+
+## Assignment 1
+- [Assigned Scenario](#Assigned-Scenario)
+- [Requirements](#Requirements)
+
+***
 
 # Assigned Scenario
 
@@ -24,6 +31,8 @@ Sophia checks social media for more event details but finds outdated information
 **Evening**
 
 As Sophia winds down for the day, she realizes how much she loves community activities but struggles to stay informed. “If there were a tool to list all local events in one place, with details and updates, it would be so much easier to participate,” she resolves.
+
+***
 
 # Requirements
 ## Business Requirement
