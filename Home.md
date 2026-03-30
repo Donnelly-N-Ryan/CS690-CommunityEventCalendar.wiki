@@ -41,5 +41,7 @@ As Sophia winds down for the day, she realizes how much she loves community acti
 
 ## Constraints
 
+## Prioritization
+
 ## Prototype
 
