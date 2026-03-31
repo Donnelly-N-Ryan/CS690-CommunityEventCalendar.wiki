@@ -47,7 +47,7 @@ A digital "bulletin board” that allows community members to view, sign up for,
 - **UC3**: Community Members can discover and stay informed about local events
     - [FR5: Community Members can view upcoming events](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/issues/6)
     - [FR6: Upcoming events display a message if the user is already signed up](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/issues/7) 
-        - for example: “Cookout (already registered)”
+        - for example: “Cookout (REGISTERED!)”
     - [FR7: Updated events will display a message stating they were updated](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/issues/8)
         - for example: “Parade (UPDATED!)”
 - **UC4**: Community Members can manage participation in local events
