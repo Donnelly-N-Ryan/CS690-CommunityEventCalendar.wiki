@@ -5,7 +5,7 @@
 - [Requirements](#Requirements)
 
 ## Assignment 2
-- [
+- [Project Structure and Flow](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/wiki/Project-Structure-and-Flow)
 ***
 
 # Assigned Scenario
