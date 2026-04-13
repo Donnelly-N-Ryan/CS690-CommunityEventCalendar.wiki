@@ -22,5 +22,7 @@ All data is stored in text files. These files are ignored in the `.gitignore`
 
 ## Roadmap
 v1.0.0 RELEASED
+
 v2.0.0 - Add ability to register and unregister for events
+
 v3.0.0 - Add ability to create and delete community members
