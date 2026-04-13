@@ -14,7 +14,7 @@
 - [Deployment Documentation](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/wiki/Deployment-Documentation)
 
 ### Release
-[v1.0.0](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/releases/tag/Latest)
+- [v1.0.0](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/releases/tag/Latest)
 ***
 
 
