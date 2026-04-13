@@ -1,12 +1,20 @@
 # Table of Contents
 
-## Assignment 1
+## Assignment 1 Requirements
 - [Assigned Scenario](#Assigned-Scenario)
 - [Requirements](#Requirements)
 
-## Assignment 2
+## Assignment 2 Design
 - [Project Structure and Flow](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/wiki/Project-Structure-and-Flow)
+
+## Iteration 1
+### Documentation
+[User Documentation]()
+[Development Documentation]()
+[Deployment Documentation]()
+
 ***
+
 
 # Assigned Scenario
 
