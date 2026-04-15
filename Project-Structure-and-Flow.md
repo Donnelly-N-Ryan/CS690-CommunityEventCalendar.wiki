@@ -1,3 +1,11 @@
+# Table of Contents
+- [Domain Model](#Domain-Model)
+- [Activity Diagrams](#Activity-Diagrams)
+- [User Interface](User-Interface)
+- [Architecture Diagram](Architecture-Diagram)
+
+
+
 # Domain Model
 
 <img width="691" height="413" alt="Domain Model vpd" src="https://github.com/user-attachments/assets/b3d52e88-359f-4a13-b060-c3794aadc079" />
@@ -24,6 +32,17 @@
 ## UC5: Community Managers control access to application
 <img width="388" height="558" alt="UC5 control access to application" src="https://github.com/user-attachments/assets/c9d7907e-f3a9-4f7d-a6bb-6b5230a9980a" />
 
+
+# User Interface
+
+## Main Menu
+<img width="514" height="296" alt="Main-Menu" src="https://github.com/user-attachments/assets/f3333f96-28d1-4dcd-807a-dc48d98d5640" />
+
+## Community Member View
+<img width="937" height="430" alt="Community Member View" src="https://github.com/user-attachments/assets/47815a01-4c64-48b0-9eb6-11482a27ac7a" />
+
+## Community Manager View
+<img width="524" height="293" alt="Community-Manager-View" src="https://github.com/user-attachments/assets/eb33cd31-dfad-4ebf-9e4c-b4e9b0a75fb6" />
 
 
 
