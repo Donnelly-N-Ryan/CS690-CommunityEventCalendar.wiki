@@ -1,8 +1,8 @@
 # Table of Contents
 - [Domain Model](#Domain-Model)
 - [Activity Diagrams](#Activity-Diagrams)
-- [User Interface](User-Interface)
-- [Architecture Diagram](Architecture-Diagram)
+- [User Interface](#User-Interface)
+- [Architecture Diagram](#Architecture-Diagram)
 
 
 
