@@ -30,9 +30,34 @@ To enter the Community manager mode, select the "manager" mode on the main scree
 1. Select the event from the list that you want to delete
 1. Confirm if you want to delete the event by typing a "y" for yes or a "n" for no.
 
+## To Add a New Community Member
+1. Select "manage members"
+1. Select "add member"
+1. Type the member's name and press enter to save
+
+
+## To Delete a Community Member
+1. Select "manage members"
+1. Select "delete member"
+1. Choose the member you wish to delete and press enter
+1. Confirm the deletion by typing "y" or cancel the deletion by typing "n", then press Enter
+
+---
+---
 
 # Community Member Mode
 To enter the community member mode, select the "community member" mode on the main screen
 
 ## To View Upcoming Events
+1. Select your name from the list of Community Members. If you do not see your name, reach out to your Community Manager to get added to the list
 1. Select "view events"
+
+## To Register for an Event
+1. Select your name from the list of Community Members.
+1. Select "register for event"
+1. Choose the event from the list you wish to register for and press enter.
+
+## To Unregister for an Event
+1. Select your name from the list of Community Members.
+1. Select "unregister for event"
+1. Select the name of the event you wish to unregister from and press enter.
