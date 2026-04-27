@@ -14,8 +14,20 @@
 - [Deployment Documentation](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/wiki/Deployment-Documentation)
 
 ### Release
-- [v1.0.0](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/releases/tag/Latest)
+- [v1.0.0](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/releases/tag/V1.0.0)
+
+
+## Iteration 2
+### Release
+- [v2.0.0](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/releases/tag/V2.0.0)
+
+
+## Iteration 3
+
+### Release
+- [v3.0.0](https://github.com/Donnelly-N-Ryan/CS690-CommunityEventCalendar/releases/tag/V3.0.0)
 ***
+
 
 
 # Assigned Scenario
