@@ -50,7 +50,12 @@ To enter the community member mode, select the "community member" mode on the ma
 
 ## To View Upcoming Events
 1. Select your name from the list of Community Members. If you do not see your name, reach out to your Community Manager to get added to the list
-1. Select "view events"
+1. Select "view all events"
+
+#TODO
+## To View All Registered for Events
+1. Select your name from the list of Community Members.
+1. Select "view registrations"
 
 ## To Register for an Event
 1. Select your name from the list of Community Members.
